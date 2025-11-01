@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Complete Guide to Learn HTML</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header>
+    <h1>📝 My Blog</h1>
+    <a href="index.html" class="back-link">← Go Back</a>
+  </header>
+
+  <article class="blog-content">
+    <h2>Complete Guide to Learn HTML</h2>
+    <p>
+      HTML stands for <b>HyperText Markup Language</b>.  
+      It builds the basic structure of every webpage —  
+      including headings, paragraphs, images, and links.
+    </p>
+    <p>
+      HTML uses tags like <code>&lt;h1&gt;, &lt;p&gt;, &lt;a&gt;</code> etc.  
+      Each tag usually has an opening and a closing part.
+    </p>
+  </article>
+
+  <section class="comments">
+    <h3>💬 Leave a Comment</h3>
+    <textarea id="commentBox" placeholder="Write your comment..."></textarea><br>
+    <button onclick="addComment()">Post</button>
+    <div id="commentList"></div>
+  </section>
+
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,91 @@
+/* --------- Basic Setup ---------- */
+body {
+  margin: 0;
+  padding: 0;
+  font-family: 'Poppins', sans-serif;
+  background: #f5f6fa;
+  color: #333;
+}
+
+/* --------- Header ---------- */
+header {
+  background: #2d3436;
+  color: white;
+  padding: 15px;
+  text-align: center;
+  position: sticky;
+  top: 0;
+}
+
+nav a {
+  color: #fff;
+  margin: 0 10px;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.back-link {
+  display: inline-block;
+  margin-top: 10px;
+  color: #ffeaa7;
+  text-decoration: none;
+}
+
+/* --------- Blog List ---------- */
+.blog-list {
+  padding: 20px;
+}
+
+.blog-card {
+  background: white;
+  padding: 15px;
+  margin-bottom: 15px;
+  border-radius: 8px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+}
+
+.blog-card a {
+  color: #0984e3;
+  text-decoration: none;
+}
+
+/* --------- Blog Content ---------- */
+.blog-content {
+  background: white;
+  margin: 20px;
+  padding: 20px;
+  border-radius: 10px;
+  line-height: 1.6;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+/* --------- Comment Section ---------- */
+.comments {
+  margin: 20px;
+  background: white;
+  padding: 15px;
+  border-radius: 10px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+textarea {
+  width: 100%;
+  height: 70px;
+  margin-bottom: 10px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  padding: 10px;
+}
+
+button {
+  background: #0984e3;
+  color: white;
+  border: none;
+  padding: 10px 15px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #74b9ff;
+}
